@@ -51,6 +51,9 @@ export const metadata: Metadata = {
       "text/markdown": "/index.md"
     }
   },
+  verification: {
+    google: "MCmi8OnV7mDEI38r6H27Va7SALNmezn9d-oaoPrjAoc"
+  },
   robots: {
     index: true,
     follow: true,
