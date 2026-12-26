@@ -1,11 +1,13 @@
 # Md Shahbaz Hashmi Ansari
 
-> I love building AI, software, and hardware. B.Tech CSE student in Siliguri. I build practical tools across software, edge AI, and electronics, and run two YouTube channels in between.
+> I love building AI, software, and hardware. B.Tech CSE student in Siliguri, India. I build practical tools across software, edge AI, and electronics, and run two YouTube channels in between.
+
+Website: https://shahbaz.tech
 
 ## Pages
-- [Home](/index.md): Overview, story, featured writing, and top projects
-- [Writing](/writing.md): Tutorials and build logs across roboattic Lab, Instructables, and Hackster
-- [Stuff](/stuff.md): Featured products, solo hackathon wins, and hardware experiments
+- [Home](https://shahbaz.tech/index.md): Overview, story, featured writing, and top projects
+- [Writing](https://shahbaz.tech/writing.md): Tutorials and build logs across roboattic Lab, Instructables, and Hackster
+- [Stuff](https://shahbaz.tech/stuff.md): Featured products, solo hackathon wins, and hardware experiments
 
 ## Key Distinctions
 - Team: Led Team Grainz to the Smart India Hackathon (SIH) 2025 Grand Finale.

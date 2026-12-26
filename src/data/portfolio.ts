@@ -26,6 +26,7 @@ export type StuffItem = {
 };
 
 export const SITE = {
+  url: "https://shahbaz.tech",
   name: "Md Shahbaz Hashmi Ansari",
   shortName: "Shahbaz",
   brandWordmark: "SHAHBAZ",
@@ -526,10 +527,12 @@ export function generateLlmsTxt(): string {
     "",
     `> ${SITE.tagline} ${SITE.bio}`,
     "",
+    `Website: ${SITE.url}`,
+    "",
     "## Pages",
-    "- [Home](/index.md): Overview, story, featured writing, and top projects",
-    "- [Writing](/writing.md): Tutorials and build logs across roboattic Lab, Instructables, and Hackster",
-    "- [Stuff](/stuff.md): Featured products, solo hackathon wins, and hardware experiments",
+    `- [Home](${SITE.url}/index.md): Overview, story, featured writing, and top projects`,
+    `- [Writing](${SITE.url}/writing.md): Tutorials and build logs across roboattic Lab, Instructables, and Hackster`,
+    `- [Stuff](${SITE.url}/stuff.md): Featured products, solo hackathon wins, and hardware experiments`,
     "",
     "## Key Distinctions",
     "- Team: Led Team Grainz to the Smart India Hackathon (SIH) 2025 Grand Finale.",

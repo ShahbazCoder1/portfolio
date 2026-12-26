@@ -3,9 +3,7 @@
 @tailwind utilities;
 
 /* Md Shahbaz Hashmi Ansari - Portfolio Styles
- * Clean docs-style layout inspired by dhravya.dev
- * Components adapted from Cue Design (https://cuedesign.space)
- * Human / Machine mode toggle inspired by parallel.ai
+ * Clean docs-style layout, theme tokens, and interactive component styles.
  */
 
 :root {
@@ -112,7 +110,7 @@ a {
   padding: 0 24px;
 }
 
-/* Top Header: Cue MagneticTabs + parallel.ai HUMAN/MACHINE Pill */
+/* Top Header: MagneticTabs + HUMAN/MACHINE Pill */
 .site-header {
   position: sticky;
   top: 0;
