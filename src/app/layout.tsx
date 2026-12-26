@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Inter, JetBrains_Mono } from "next/font/google";
 import type { ReactNode } from "react";
+import CustomCursor from "@/components/cue/CustomCursor";
 import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
 import { SiteProvider } from "@/components/SiteProvider";
@@ -53,6 +54,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
       </head>
       <body>
         <SiteProvider>
+          <CustomCursor />
           <div id="top">
             <SiteHeader />
             <main>{children}</main>
