@@ -140,35 +140,6 @@ export default function HomeClient() {
         <section className="section" aria-labelledby="gh-heading">
           <ContributionGraph />
         </section>
-
-        <div className="cta-strip">
-          <div className="cta-socials">
-            <a href={SITE.links.github} target="_blank" rel="noopener noreferrer">
-              GitHub
-            </a>
-            <a href={SITE.links.linkedin} target="_blank" rel="noopener noreferrer">
-              LinkedIn
-            </a>
-            <a href={SITE.links.x} target="_blank" rel="noopener noreferrer">
-              X
-            </a>
-            <a href={`mailto:${SITE.email}`}>Email</a>
-            <a href={SITE.links.instructables} target="_blank" rel="noopener noreferrer">
-              Instructables
-            </a>
-            <a href={SITE.links.hackster} target="_blank" rel="noopener noreferrer">
-              Hackster
-            </a>
-          </div>
-          <a
-            className="cta-content"
-            href={SITE.links.youtubeRobo}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            I make content too <span aria-hidden="true">→</span>
-          </a>
-        </div>
       </div>
 
       <MachineView page="home" />

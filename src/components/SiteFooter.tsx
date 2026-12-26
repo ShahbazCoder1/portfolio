@@ -20,7 +20,8 @@ const COLUMNS: AsciiFooterColumn[] = [
       { label: "roboattic Lab", href: SITE.links.youtubeRobo, external: true },
       { label: "Sketchware Expert", href: SITE.links.youtubeSketch, external: true },
       { label: "roboatticlab.com", href: SITE.links.roboatticSite, external: true },
-      { label: "Instructables", href: SITE.links.instructables, external: true }
+      { label: "Instructables", href: SITE.links.instructables, external: true },
+      { label: "Hackster", href: SITE.links.hackster, external: true }
     ]
   },
   {
