@@ -1,0 +1,22 @@
+# Md Shahbaz Hashmi Ansari
+
+> I love building AI, software, and hardware. B.Tech CSE student in Siliguri. I build practical tools across software, edge AI, and electronics, and run two YouTube channels in between.
+
+## Pages
+- [Home](/index.md): Overview, story, featured writing, and top projects
+- [Writing](/writing.md): Tutorials and build logs across roboattic Lab, Instructables, and Hackster
+- [Stuff](/stuff.md): Featured products, solo hackathon wins, and hardware experiments
+
+## Key Distinctions
+- Team: Led Team Grainz to the Smart India Hackathon (SIH) 2025 Grand Finale.
+- Solo: Built GazeConnect (Winner, Agentic AI Premier League by GDG Siliguri), TrackGuard DHR (1st Runner-up, GDG Siliguri Code For Communities: Toy Train Edition), and Make It Wearable Engineering Student Contest (Runner-up).
+
+## Profiles
+- GitHub: https://github.com/ShahbazCoder1
+- LinkedIn: https://www.linkedin.com/in/shahbaz-hashmi-ansari/
+- X: https://x.com/Sketchwarexpert
+- YouTube (roboattic Lab): https://www.youtube.com/@roboatticLab
+- YouTube (Sketchware Expert): https://www.youtube.com/@SketchwareExpert
+- Instructables: https://www.instructables.com/member/Shahbaz%20Hashmi%20Ansari (30 guides, 141,937+ views, 10+ featured)
+- Hackster: https://www.hackster.io/roboattic_Lab (28 projects, #314 community ranking)
+- Email: shahbazhashmi14a@gmail.com
