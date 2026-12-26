@@ -16,7 +16,7 @@ B.Tech CSE student in Siliguri. I build practical tools across software, edge AI
 
 ## Story
 
-- Grew up in Siliguri, West Bengal.
+- Grew up in Birpara, West Bengal. Currently based in Siliguri.
 - Finished ISC science at St. James' School, then started B.Tech CSE at Siliguri Institute of Technology (class of 2028).
 - Started messing with Android apps and Arduino early. That turned into [Sketchware Expert](https://www.youtube.com/@SketchwareExpert) (~4K subs, Hindi no-code) and [roboattic Lab](https://roboatticlab.com) (robotics & DIY electronics, 30 Instructables, 141K+ views, 10+ featured, and 28 Hackster projects at #314 community ranking).
 - Worked with hardware brands like Seeed Studio, JLCMC, NextPCB, D-Robotics, and RapidDirect.

@@ -54,8 +54,8 @@ export const SITE = {
   },
   story: [
     {
-      text: "Grew up in Siliguri, West Bengal.",
-      md: "Grew up in Siliguri, West Bengal."
+      text: "Grew up in Birpara, West Bengal. Currently based in Siliguri.",
+      md: "Grew up in Birpara, West Bengal. Currently based in Siliguri."
     },
     {
       text: "Finished ISC science at St. James' School, then started B.Tech CSE at Siliguri Institute of Technology (class of 2028).",

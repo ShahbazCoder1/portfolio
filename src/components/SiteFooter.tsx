@@ -46,7 +46,7 @@ export default function SiteFooter() {
     <AsciiFooter
       brand={SITE.brandWordmark}
       title={SITE.name}
-      tagline="Building AI, software, and hardware from Siliguri, India. Hover the ASCII wordmark below."
+      tagline="Building AI, software, and hardware from Siliguri, India."
       columns={COLUMNS}
       copyright={SITE.copyright}
       bottomLinks={BOTTOM_LINKS}
