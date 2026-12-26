@@ -1,3 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
 /* Md Shahbaz Hashmi Ansari - Portfolio Styles
  * Clean docs-style layout inspired by dhravya.dev
  * Components adapted from Cue Design (https://cuedesign.space)
@@ -36,8 +40,8 @@
   --md-code: #0f766e;
   --md-bold: #111113;
 
-  --font-sans: "Inter", ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-sans: var(--font-inter), "Inter", ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 
   --container: 720px;
 }
@@ -75,12 +79,6 @@
   --md-bold: #f5f5f7;
 }
 
-*,
-*::before,
-*::after {
-  box-sizing: border-box;
-}
-
 html {
   scroll-behavior: smooth;
   -webkit-font-smoothing: antialiased;
@@ -103,23 +101,6 @@ a {
   text-decoration: none;
 }
 
-button {
-  font: inherit;
-  color: inherit;
-}
-
-.sr-only {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  padding: 0;
-  margin: -1px;
-  overflow: hidden;
-  clip: rect(0, 0, 0, 0);
-  white-space: nowrap;
-  border: 0;
-}
-
 .wrap {
   width: 100%;
   max-width: var(--container);
@@ -127,9 +108,7 @@ button {
   padding: 0 24px;
 }
 
-/* ---------------------------------------------------------------
- * Top Header: Cue MagneticTabs + parallel.ai HUMAN/MACHINE Pill
- * --------------------------------------------------------------- */
+/* Top Header: Cue MagneticTabs + parallel.ai HUMAN/MACHINE Pill */
 .site-header {
   position: sticky;
   top: 0;
@@ -152,7 +131,6 @@ button {
   gap: 16px;
 }
 
-/* Cue: Magnetic Pill Tab Bar */
 .mgt {
   font-family: var(--font-sans);
   min-width: 0;
@@ -165,7 +143,7 @@ button {
   max-width: 100%;
   align-items: center;
   gap: 2px;
-  padding: 11px 0 11px;
+  padding: 11px 0;
 }
 
 .mgt-pill {
@@ -218,7 +196,6 @@ button {
   transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1), width 0.35s cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 
-/* Header Right controls */
 .header-controls {
   display: flex;
   align-items: center;
@@ -226,7 +203,6 @@ button {
   flex-shrink: 0;
 }
 
-/* parallel.ai-inspired HUMAN / MACHINE radio pill */
 .mode-toggle {
   display: inline-flex;
   align-items: center;
@@ -296,9 +272,6 @@ button {
   transform: scale(1);
 }
 
-/* ---------------------------------------------------------------
- * Main Content Shell + Human/Machine Switching
- * --------------------------------------------------------------- */
 main {
   padding: 56px 0 72px;
 }
@@ -315,11 +288,10 @@ main {
   display: none;
 }
 
-/* ---------------------------------------------------------------
- * Hero (dhravya.dev structure + crisp portrait + Cue LineReveal)
- * --------------------------------------------------------------- */
+/* Hero */
 .hero {
   margin-bottom: 42px;
+  position: relative;
 }
 
 .hero-top {
@@ -356,7 +328,6 @@ main {
   font-family: var(--font-mono);
 }
 
-/* Cue: Line-By-Line Scroll Reveal */
 .lrv-p {
   margin: 0 0 14px;
   font-size: clamp(26px, 4.4vw, 34px);
@@ -394,9 +365,7 @@ main {
   color: var(--ink-secondary);
 }
 
-/* ---------------------------------------------------------------
- * Sections & Story Timeline
- * --------------------------------------------------------------- */
+/* Sections & Story */
 .section {
   margin-top: 52px;
 }
@@ -451,7 +420,7 @@ main {
   text-decoration: underline;
   text-decoration-color: var(--line-strong);
   text-underline-offset: 3px;
-  transition: text-decoration-color 0.15s ease, color 0.15s ease;
+  transition: text-decoration-color 0.15s ease;
 }
 
 .story-list a:hover {
@@ -463,9 +432,7 @@ main {
   font-weight: 600;
 }
 
-/* ---------------------------------------------------------------
- * Writing List (Home + /writing)
- * --------------------------------------------------------------- */
+/* Writing List */
 .writing-list {
   list-style: none;
   margin: 0;
@@ -485,7 +452,7 @@ main {
   padding: 13px 6px;
   margin: 0 -6px;
   border-radius: 8px;
-  transition: background-color 0.16s ease, transform 0.16s ease;
+  transition: background-color 0.16s ease;
 }
 
 .writing-link:hover {
@@ -539,9 +506,7 @@ main {
   gap: 8px;
 }
 
-/* ---------------------------------------------------------------
- * Stuff (Homepage 4-item list + /stuff cards & experiments)
- * --------------------------------------------------------------- */
+/* Stuff Cards */
 .stuff-home-list {
   display: grid;
   gap: 10px;
@@ -581,7 +546,7 @@ a.stuff-card:hover {
 
 .stuff-arrow {
   display: inline-block;
-  margin-left: 3px;
+  margin-left: 4px;
   color: var(--faint);
   font-size: 13.5px;
   transition: transform 0.16s ease, color 0.16s ease;
@@ -601,6 +566,7 @@ a.stuff-card:hover .stuff-arrow {
   padding: 2px 8px;
   border-radius: 999px;
   white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .stuff-desc {
@@ -610,7 +576,6 @@ a.stuff-card:hover .stuff-arrow {
   color: var(--muted);
 }
 
-/* /stuff page grid */
 .stuff-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -712,9 +677,7 @@ a.exp-title:hover {
   text-decoration-color: var(--ink);
 }
 
-/* ---------------------------------------------------------------
- * GitHub Contribution Graph
- * --------------------------------------------------------------- */
+/* GitHub Contribution Graph */
 .gh-box {
   padding: 18px;
   border-radius: 14px;
@@ -836,7 +799,7 @@ a.exp-title:hover {
   opacity: 1;
 }
 
-/* Home content CTA strip */
+/* Home CTA Strip */
 .cta-strip {
   margin-top: 40px;
   padding-top: 22px;
@@ -875,9 +838,7 @@ a.exp-title:hover {
   text-underline-offset: 3px;
 }
 
-/* ---------------------------------------------------------------
- * Machine Mode (.md interface) + Cue CopyPlus Dual Copy Button
- * --------------------------------------------------------------- */
+/* Machine Mode (.md) + Cue CopyPlus */
 .md-shell {
   border-radius: 14px;
   border: 1px solid var(--md-border);
@@ -939,7 +900,6 @@ a.exp-title:hover {
   border-color: var(--line);
 }
 
-/* Cue: CopyPlus Dual Copy Button */
 .cpx {
   position: relative;
   display: inline-block;
@@ -1152,9 +1112,7 @@ a.exp-title:hover {
   text-underline-offset: 3px;
 }
 
-/* ---------------------------------------------------------------
- * Cue: Ascii Wordmark Footer Ripple
- * --------------------------------------------------------------- */
+/* Cue: AsciiFooter */
 .af-shell {
   padding: 0 24px 28px;
 }
@@ -1375,9 +1333,6 @@ a.exp-title:hover {
   -webkit-mask: linear-gradient(transparent 70%, #000 100%);
 }
 
-/* ---------------------------------------------------------------
- * Responsive
- * --------------------------------------------------------------- */
 @media (max-width: 680px) {
   .header-inner {
     padding: 0 16px;
